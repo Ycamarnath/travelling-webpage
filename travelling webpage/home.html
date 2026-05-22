@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid gray;
+    background-color: yellow;
+    color: black;
+    position: fixed;
+    width: 100%;
+    height: 80px;
+    padding-left: 35px;
+    z-index: 5;
+}
+header h1{
+    animation:Scroll 2s infinite ease-in-out;
+}
+@keyframes Scroll {
+    0%{
+        transform: translatex(0px);
+    }
+    50%{
+        transform: translatex(20px);
+    }
+    100%{
+        transform: translatex(opx);
+    }
+}
+nav{
+    color: black;
+    margin-right: 80px;
+    margin-top: 25px;
+    
+}
+nav a{
+    padding-left: 20px;
+    color: black;
+    text-decoration: none;
+
+}
+
+
+/*--------------------------------- header ends ----------*/
+
+.hero{
+    height: 550px;
+    background: url(https://www.thetimes.com/imageserver/image/3ece3647-290e-432a-a423-c9ab59284a56.jpg?strip=all&format=webp&crop=1600px%2C900px%2C0px%2C0px&resize=1328)no-repeat center/cover;
+    width: 100%;
+}
+.hero h1{
+        animation:Glow 3s ease forwards infinite;
+    }
+    @keyframes Glow{
+        from{
+            opacity:0;
+        }
+        to{ 
+            opacity:3;
+        }
+    }
+
+.hero p{
+
+    padding-left: 120px;
+    animation:Glow 3s ease forwards infinite;
+    }
+    @keyframes Glow{
+        from{
+            opacity:0;
+        }
+        to{ 
+            opacity:3;
+        }
+    }    
+.hero h1{
+    padding-top: 260px;
+    padding-left: 320px;
+    font-size: 50px;
+    color:black;
+}
+
+.hero h3{
+    padding-top: 95px;
+    padding-left: 20px;
+}
+.hero img{
+    margin-left: 900px;
+    margin-top: -150px;
+    border-radius: 50%;
+    border: 3px solid black;
+    
+}
+/*----------------------------------------------  hero ends --------------*/
+
+.hometexts{
+    display: flex;
+    gap: 100px;
+     height: 350px;
+    background-color: gainsboro;
+    margin-top: 20px;
+    padding-top: 90px;
+    padding-left: 150px;
+
+}
+.hometext1{
+    border: 1px solid black;
+    height: 150px;
+    width: 180px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 5px 5px black;
+    animation: float 2s infinite;
+}
+@keyframes float{
+    0%{
+        transform: translatey(0px);
+        
+    }
+    50%{
+         transform: translatey(20px);
+
+    }
+    100%{
+         transform: translatey(0px);
+    }
+}
+.hometext2{
+    border: 1px solid black;
+    height: 150px;
+    width: 180px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 5px 5px black;
+     animation: float2 2s infinite;
+}
+@keyframes float2{
+    0%{
+        transform: translatex(0px);
+        
+    }
+    50%{
+         transform: translatex(20px);
+
+    }
+    100%{
+         transform: translatex(0px);
+    }
+}
+
+.home{
+    height: 650px;
+    background-color: whitesmoke;
+}
+.home h1{
+    padding-top: 60px;
+    text-align: center;
+}
+.home p{
+    text-align: center;
+    padding-top: 25px;
+    font-size: 20px;
+}
+
+/*------------------------------------------------------- 1st page ends ------------*/
+.homecards{
+    display: flex;
+    gap: 30px;
+    padding-left: 26px;
+    padding-top: 110px;
+}
+.homecard1{
+    border: 2px solid black;
+    height: 350px;
+    width: 280px;
+     color: white;
+    border-radius: 15px;
+    background: url(https://www.easysim.global/img/1dc10c57-d205-49cf-bd8e-7dd12f71331d/uae-the-palm-jumeirah.webp?fm=webp&q=80&auto=compress%2Cformat&fit=min&crop=1920%2C1280%2C0%2C0) no-repeat center/cover;
+}
+.homecard1,.homecard2,.homecard3,.homecard4{
+    animation: scroll 2s ease-in-out infinite;
+}
+@keyframes scroll {
+    0%{
+        transform: translatex(0px);
+    }
+    50%{
+        transform: translatex(15px);
+    }
+    100%{
+        transform: translatex(0px);
+    }
+    
+}
+.homecard1 h2{
+    text-align: center;
+     padding-top: 200px;
+    
+}
+
+.homecard2{
+    border: 2px solid black;
+    height: 350px;
+    width: 280px;
+     color: white;
+    border-radius: 15px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi_P1tGHkWSUgsZVtr4ce9OibP2V9F-SwQww&s) no-repeat center/cover;
+}
+.homecard2 h2{
+    text-align: center;
+    padding-top: 200px;
+    
+}
+.homecard3{
+    border: 2px solid black;
+    height: 350px;
+    width: 280px;
+    color: white;
+    border-radius: 15px;
+    background: url(https://visitbalitour.com/wp-content/uploads/2025/10/Bali-8-days-package.jpg) no-repeat center/cover;
+}
+.homecard3 h2{
+    text-align: center;
+     padding-top: 200px;
+    
+}
+.homecard4{
+    border: 2px solid black;
+    height: 350px;
+    width: 280px;
+     color: white;
+    border-radius: 15px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0IfTknPKmSE4MjoeOUDkUmHxNFm2d44YG-w&s) no-repeat center/cover;
+}
+.homecard4 h2{
+    text-align: center;
+     padding-top: 200px;
+}
+
+/*---------------------------------------------------- 2nd page ends ----------------*/
+
+.footer{
+    height: 450px;
+    margin-top: 20px;
+    background-color:lightgray;
+    color: black;
+    border: 2px solid black;
+    display: flex;
+}
+.footer h1{
+    padding-left: 70px;
+    padding-top: 100px;
+}
+.footer p{
+    padding-left: 70px;
+    padding-top: 50px;
+}
+.icons{
+    padding-left: 80px;
+    padding-top: 40px;
+    gap: 25px;
+    font-size: 30px;
+}
+.footerbtn{
+    border: 1px solid white;
+    background-color: white;
+    color: black;
+    margin-top: 120px;
+    margin-left: 70px;
+    padding: 15px 15px 15px 15px;
+    border-radius: 5px;
+}
+.middle{
+    margin-left: 250px;
+    margin-top: 100px;
+}
+.middle h3{
+    font-size: 30px;
+}
+.middle span{
+    text-decoration: underline;
+    padding-top: 25px;
+}
+.middle p{
+    padding-top: 20px;
+   padding-left: 6px;
+}
+.right{
+    margin-top: 100px;
+}
+.right h3{
+    font-size: 30px;
+    padding-left: 300px;
+}
+.right p{
+    padding-left: 300px;
+}
+.copyright{
+    height: 50px;
+    background-color: rgb(137, 146, 40);
+    color: black;
+}
+.copyright p{
+    padding: 15px ;
+    text-align: center;
+}
+/*--------------------------------------------- footer ends -------------*/
+
+/* ---------------- HAMBURGER ---------------- */
+
+#menu-toggle{
+    display: none;
+}
+
+.menu-icon{
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    margin-right: 30px;
+    margin-top: 25px;
+    color: black;
+}
+
+
+/* ---------------- TABLET ---------------- */
+
+@media(max-width:992px){
+
+    header{
+        padding-left: 20px;
+    }
+
+    nav{
+        margin-right: 30px;
+    }
+
+    .hero h1{
+        padding-left: 120px;
+        font-size: 40px;
+    }
+
+    .hometexts{
+        flex-wrap: wrap;
+        height: auto;
+        padding: 50px;
+        justify-content: center;
+    }
+
+    .home{
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .homecards{
+        flex-wrap: wrap;
+        justify-content: center;
+        padding-left: 0;
+    }
+
+    .footer{
+        flex-wrap: wrap;
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .middle{
+        margin-left: 70px;
+    }
+
+    .right h3,
+    .right p{
+        padding-left: 70px;
+    }
+
+}
+
+
+
+/* ---------------- MOBILE ---------------- */
+
+@media(max-width:768px){
+
+    .menu-icon{
+        display: block;
+    }
+
+    nav{
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: yellow;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        overflow: hidden;
+        max-height: 0;
+        transition: 0.5s;
+        margin-right: 0;
+    }
+
+    nav a{
+        padding: 18px;
+        border-top: 1px solid gray;
+    }
+
+    #menu-toggle:checked ~ nav{
+        max-height: 350px;
+    }
+
+    .hero{
+        height: 450px;
+    }
+
+    .hero h1{
+        padding-left: 40px;
+        padding-top: 200px;
+        font-size: 32px;
+    }
+
+    .hero p{
+        padding-left: 40px;
+    }
+
+    .hometexts{
+        padding-left: 20px;
+        padding-right: 20px;
+        gap: 40px;
+    }
+
+    .hometext1,
+    .hometext2{
+        width: 100%;
+        height: auto;
+        text-align: center;
+    }
+
+    .homecards{
+        gap: 25px;
+        padding-top: 50px;
+    }
+
+    .homecard1,
+    .homecard2,
+    .homecard3,
+    .homecard4{
+        width: 90%;
+    }
+
+    .footer{
+        flex-direction: column;
+    }
+
+    .footer h1,
+    .footer p,
+    .icons,
+    .footerbtn{
+        padding-left: 25px;
+        margin-left: 0;
+    }
+
+    .middle{
+        margin-left: 25px;
+        margin-top: 50px;
+    }
+
+    .right{
+        margin-top: 50px;
+    }
+
+    .right h3,
+    .right p{
+        padding-left: 25px;
+    }
+
+}
+
+
+
+/* ---------------- SMALL MOBILE ---------------- */
+
+@media(max-width:480px){
+
+    header h1{
+        font-size: 22px;
+        padding-top: 10px;
+    }
+
+    .hero h1{
+        font-size: 24px;
+        padding-left: 20px;
+    }
+
+    .hero h3{
+        padding-left: 20px;
+    }
+
+    .home h1{
+        font-size: 28px;
+        padding: 30px 15px 0;
+    }
+
+    .home p{
+        font-size: 16px;
+        padding: 20px;
+    }
+
+    .homecard1,
+    .homecard2,
+    .homecard3,
+    .homecard4{
+        height: 320px;
+    }
+
+    .footer h1{
+        font-size: 28px;
+    }
+
+}
+
+
+
+
+</style>
+
+
+
+    <header>
+
+        <h1>
+            Travell <br>
+                Bookings
+        </h1>
+
+        <input type="checkbox" id="menu-toggle">
+<label for="menu-toggle" class="menu-icon">
+    <i class="fa-solid fa-bars"></i>
+</label>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallary.html">Gallary</a>
+            <a href="booking.html">Bookings</a>
+            <a href="agency.html">Agency</a>
+        </nav>
+    </header>
+
+    <!------------------------------------------------- header ends ---------->
+
+    <section class="hero">
+        <h3>A G E N C Y</h3>
+
+        <h1>
+            H O M E P A G E.
+        </h1>
+       
+        
+
+    </section>
+    <!------------------------------------------------ hero ends --------->
+
+    <section class="hometexts">
+        
+            <div class="hometext1">
+                <h1>singapore</h1>
+                <p>
+                    singapore offically the <br>
+                    republic of singapore<br>
+                    is an island country
+                </p>
+            </div>
+
+             <div class="hometext2">
+                <h1>Maldives</h1>
+                <p>
+                    the maldive offically<br>
+                    republic of maldives and<br>
+                    historical place
+                     
+                </p>
+            </div>
+
+            <div class="hometext1">
+                <h1>Bali</h1>
+                <p>
+                    bali is a world record <br>
+                    indonesia province forms<br>
+                    lush volcain mountains     
+                </p>
+            </div>
+
+             <div class="hometext2">
+                <h1>Dubai</h1>
+                <p>
+                    dubai is a city and emirate<br>
+                    united arab emirates in<br>
+                    know for luxeares
+
+                </p>
+                   
+            </div>
+    </section>
+    <!---------------------------------------------- 1st page ends-------------->
+
+    <section class="home">
+
+        <h1>Top destinations in skylin travel</h1>
+        <p>explore a different way of travel </p>
+
+        <div class="homecards">
+            <div class="homecard1">
+                <h2>singapore</h2>
+                <p>
+                    singapore offically the <br>
+                    republic of singapore<br>
+                    is an island country
+                </p>
+            </div>
+
+             <div class="homecard2">
+                <h2>maldives</h2>
+                <p>
+                    the maldive offically<br>
+                    republic of maldives and<br>
+                    historical place
+                </p>
+            </div>
+
+             <div class="homecard3">
+                <h2>bali</h2>
+                <p>
+                    bali is a world record <br>
+                    indonesia province forms<br>
+                    lush volcain mountains
+                </p>
+            </div>
+
+             <div class="homecard4">
+                <h2>dubai</h2>
+                <p>
+                    dubai is a city and emirate<br>
+                    united arab emirates in<br>
+                    know for luxeares
+                </p>
+            </div>
+        </div>
+
+
+
+    </section>
+    <!---------------------------------------------------- 2nd page ends------------>
+
+     <section class="footer">
+
+    <div class="leftside">
+      <h1> Woeld Travelling </h1>
+      <p>
+        whether you are looking for a world tour <br>
+        packages for couples , a fun family getaway,<br>
+         or an adventuors signature to gulmarg trip
+      </p>
+     
+       <div class="icons">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <br>
+        <br>
+        <buttin class="footerbtn">BACK TO TOP</buttin>
+    </div>
+
+    <div class="middle">
+      <h3>Quick Links</h3>
+      <span>Homepage</span><br>
+      <br>
+      <p> products<br>
+        <br>
+          trails<br>
+          <br>
+          partners<br>
+          <br>
+          support<br>
+          <br>
+          Contact Us<br>
+          <br>
+          blogs
+      </p>
+    </div>
+
+    <div class="right">
+      <h3>about</h3>
+      <p>
+        company<br>
+        <br>
+        customers<br>
+        <br>
+        offices<br>
+      </p>
+    </div>
+
+  </section>
+
+    
+</body>
+</html>

@@ -1,0 +1,763 @@
+ <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <style>
+
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid gray;
+    background-color: yellow;
+    color: black;
+    position: fixed;
+    width: 100%;
+    height: 80px;
+    padding-left: 35px;
+    z-index: 5;
+}
+.header h1{
+    animation:Scroll 2s infinite ease-in-out;
+}
+@keyframes Scroll {
+    0%{
+        transform: translatex(0px);
+    }
+    50%{
+        transform: translatex(20px);
+    }
+    100%{
+        transform: translatex(opx);
+    }
+}
+nav{
+    color: black;
+    margin-right: 80px;
+    margin-top: 25px;
+    
+}
+nav a{
+    padding-left: 20px;
+    color: black;
+    text-decoration: none;
+
+}
+/*--------------------------------- ends header ----------*/
+.types{
+    height: 650px;
+    background-color: bisque;
+}
+.twosides{
+    display: flex;
+    gap: 300px;
+}
+.leftside img{
+    margin-top: 180px;
+    margin-left: 70px;
+    border: 1px solid black;
+    border-radius: 15px;
+    box-shadow: 0px 3px 3px 3px black;
+    animation: move 3s infinite;
+}
+@keyframes move{
+    from{
+        transform: translatex(0px);
+    }
+    to{
+        transform: translatex(150px);
+    }
+}
+.rightside {
+    margin-top: 100px;
+    margin-left: 70px;
+    
+}
+.agencycard1{
+    border: 2px solid black;
+    font-size: 35px;
+    margin-top: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px 4px black;
+    animation: scroll1 2s infinite;
+
+}
+@keyframes scroll1{
+    from{
+        transform: translatex(0px);
+    }
+    to{
+        transform: translatex(60px);
+    }
+}
+
+.agencycard2{
+    border: 2px solid black;
+    font-size: 35px;
+    margin-top: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px 4px black;
+    animation: scroll2 2s infinite;
+
+}
+@keyframes scroll2{
+    from{
+        transform: translatex(0px);
+    }
+    to{
+        transform: translatex(-60px);
+    }
+}
+/*------------------------------------------- ends 1stpage ------*/
+
+.hotdeals{
+    height: 650px;
+    margin-top: 20px;
+    background-color: whitesmoke;
+}
+.hotdeals h1{
+    padding-top: 28px;
+    text-align: center;
+    font-size: 40px;
+}
+.hotdeals p{
+    padding-top: 28px;
+    text-align: center;
+}
+.hotdealsimgs img{
+    margin-top: 80px;
+    margin-left: 70px;
+    border: 5px solid black;
+    border-radius: 20px;
+    box-shadow: 0px 5px 5px 5px black;
+
+}
+.agencybtns{
+    display: flex;
+    gap: 250px;
+    margin-left: 150px;
+    font-size: 30px;
+}
+.btn{
+    border: 1px solid black;
+    height: 30px;
+    width: 140px;
+    text-align: center;
+    background-color: yellow;
+    border-radius: 5px;
+    margin-top: -50px;
+    animation: float 3s infinite;
+}
+@keyframes float{
+    from{
+        transform: translatey(0px);
+    }
+    to{
+         transform: translatey(-100px);
+
+    }
+}
+/*--------------------------------------------- 2nd page ends-----------*/
+
+.agency{
+    height: 500px;
+    margin-top: 20px;
+    background: url(https://images.unsplash.com/photo-1507525428034-b723cf961d3e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmVhY2h8ZW58MHx8MHx8fDA%3D)no-repeat center/cover;
+
+}
+.agencytext{
+    padding-top: 150px;
+    padding-left: 450px;
+}
+.agencyicon a{
+    gap: 20px;
+    background-color: white;
+    width: 70px;
+    height: 60px;
+    font-size: 25px;
+    padding-top: 10px;
+    padding-left: 4px;
+    border: 1px solid black;
+    border-radius: 50%;
+
+}
+.agencyicon{
+    margin-left: 250px;
+    margin-top: 40px;
+}
+.agencybar{
+    display: flex;
+    background-color: white;
+    height: 50px;
+    width: 60%;
+    padding-top: 5px;
+    border: 2px solid brown;
+    border-radius: 20px;
+    margin-left: 370px;
+    margin-top: -44px;
+ 
+}
+.agencybar h1{
+    padding-left: 30px;
+}
+.agencytext{
+    animation: glow 3s infinite;
+}
+@keyframes glow{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.agencyicon{
+    animation: glow 3s infinite;
+}
+@keyframes glow{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.agencybar{
+    animation: glow 3s infinite;
+}
+@keyframes glow{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+
+/*------------------------------------- 3rd page ends -----------*/
+
+.footer{
+    height: 450px;
+    margin-top: 20px;
+    background-color:lightgray;
+    color: black;
+    border: 2px solid black;
+    display: flex;
+}
+.footer h1{
+    padding-left: 70px;
+    padding-top: 100px;
+}
+.footer p{
+    padding-left: 70px;
+    padding-top: 50px;
+}
+.icons{
+    padding-left: 80px;
+    padding-top: 40px;
+    gap: 25px;
+    font-size: 30px;
+}
+.footerbtn{
+    border: 1px solid white;
+    background-color: white;
+    color: black;
+    margin-top: 120px;
+    margin-left: 70px;
+    padding: 15px 15px 15px 15px;
+    border-radius: 5px;
+}
+.middle{
+    margin-left: 250px;
+    margin-top: 100px;
+}
+.middle h3{
+    font-size: 30px;
+}
+.middle span{
+    text-decoration: underline;
+    padding-top: 25px;
+}
+.middle p{
+    padding-top: 20px;
+   padding-left: 6px;
+}
+.right{
+    margin-top: 100px;
+}
+.right h3{
+    font-size: 30px;
+    padding-left: 300px;
+}
+.right p{
+    padding-left: 300px;
+}
+.copyright{
+    height: 50px;
+    background-color: rgb(137, 146, 40);
+    color: black;
+}
+.copyright p{
+    padding: 15px ;
+    text-align: center;
+}
+
+/*--------------------------------- footer ends -----------------------*/
+
+/* ---------------- HAMBURGER ---------------- */
+
+#menu-toggle{
+    display: none;
+}
+
+.menu-icon{
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    margin-right: 30px;
+    margin-top: 25px;
+    color: black;
+}
+
+
+
+/* ---------------- TABLET ---------------- */
+
+@media(max-width:992px){
+
+    .header{
+        padding-left: 20px;
+        align-items: center;
+    }
+
+    nav{
+        margin-right: 30px;
+    }
+
+    .types{
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .twosides{
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .leftside img{
+        margin-left: 0;
+        margin-top: 130px;
+    }
+
+    .rightside{
+        margin-left: 0;
+        margin-top: 0;
+        width: 80%;
+    }
+
+    .hotdeals{
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .hotdealsimgs{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hotdealsimgs img{
+        margin-left: 0;
+    }
+
+    .agencybtns{
+        gap: 50px;
+        margin-left: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 70px;
+    }
+
+    .agency{
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .agencytext{
+        padding-left: 0;
+        text-align: center;
+        padding-top: 120px;
+    }
+
+    .agencyicon{
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .agencybar{
+        margin-left: auto;
+        margin-right: auto;
+        width: 90%;
+        flex-wrap: wrap;
+        height: auto;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .footer{
+        flex-wrap: wrap;
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .middle{
+        margin-left: 70px;
+    }
+
+    .right h3,
+    .right p{
+        padding-left: 70px;
+    }
+
+}
+
+
+
+/* ---------------- MOBILE ---------------- */
+
+@media(max-width:768px){
+
+    .menu-icon{
+        display: block;
+    }
+
+    nav{
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: yellow;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        overflow: hidden;
+        max-height: 0;
+        transition: 0.5s;
+        margin-right: 0;
+    }
+
+    nav a{
+        padding: 18px;
+        border-top: 1px solid gray;
+    }
+
+    #menu-toggle:checked ~ nav{
+        max-height: 350px;
+    }
+
+    .leftside img{
+        width: 90%;
+        height: auto;
+        margin-top: 120px;
+    }
+
+    .rightside{
+        width: 90%;
+    }
+
+    .agencycard1,
+    .agencycard2{
+        font-size: 25px;
+    }
+
+    .hotdeals h1{
+        font-size: 32px;
+    }
+
+    .hotdealsimgs img{
+        width: 90%;
+        height: auto;
+    }
+
+    .agencybtns{
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .agencytext h1{
+        font-size: 28px;
+        padding: 0 20px;
+    }
+
+    .agencytext p{
+        padding: 20px;
+    }
+
+    .agencybar h1{
+        font-size: 20px;
+        padding-left: 10px;
+    }
+
+    .footer{
+        flex-direction: column;
+    }
+
+    .footer h1,
+    .footer p,
+    .icons,
+    .footerbtn{
+        padding-left: 25px;
+        margin-left: 0;
+    }
+
+    .middle{
+        margin-left: 25px;
+        margin-top: 50px;
+    }
+
+    .right{
+        margin-top: 50px;
+    }
+
+    .right h3,
+    .right p{
+        padding-left: 25px;
+    }
+
+}
+
+
+
+/* ---------------- SMALL MOBILE ---------------- */
+
+@media(max-width:480px){
+
+    .header h1{
+        font-size: 22px;
+        padding-top: 10px;
+    }
+
+    .agencycard1,
+    .agencycard2{
+        font-size: 20px;
+    }
+
+    .hotdeals h1{
+        font-size: 26px;
+    }
+
+    .agencytext h1{
+        font-size: 22px;
+    }
+
+    .agencytext p{
+        font-size: 14px;
+    }
+
+    .agencybar h1{
+        font-size: 16px;
+    }
+
+    .btn{
+        width: 120px;
+        font-size: 20px;
+    }
+
+    .footer h1{
+        font-size: 26px;
+    }
+
+}
+
+</style>
+
+
+    <header class="header">
+         <h1>
+            Travell <br>
+                Bookings
+        </h1>
+
+        <input type="checkbox" id="menu-toggle">
+
+<label for="menu-toggle" class="menu-icon">
+    <i class="fa-solid fa-bars"></i>
+</label>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallary.html">Gallary</a>
+            <a href="booking.html">Bookings</a>
+            <a href="agency.html">Agency</a>
+        </nav>
+    </header>
+    <!------------------------------------------ header ends ----------->
+    
+    <section class="types">
+        <div class="twosides">
+            <div class="leftside">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbAnAcpU6QukiypnhnbS9Ng6Z3lPGOmuUlLw&s" width="300px" height="380px">
+            </div>
+            <div class="rightside">
+                <div class="agencycard1">
+                    <p>Tour package</p>
+                </div>
+
+                 <div class="agencycard2">
+                    <p>car Rental</p>
+                </div>
+
+                 <div class="agencycard1">
+                    <p>Hotel Booking</p>
+                </div>
+
+                 <div class="agencycard2">
+                    <p>Tickets & Servicess</p>
+                </div>
+
+                 <div class="agencycard1">
+                    <p>Passport and Visa</p>
+                </div>
+
+                 <div class="agencycard2">
+                    <p>Travel Enquiry</p>
+                </div>
+
+                 <div class="agencycard1">
+                    <p>Travel Insurence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!------------------------------------------ page1 ends ------------>
+
+    <section class="hotdeals">
+        <h1>Hot Deals</h1>
+        <p>the World Is Waiting For You</p>
+        <div class="hotdealsimgs">
+            <img src="https://media-cdn.tripadvisor.com/media/photo-s/01/1e/e3/5c/beaouty-of-munnar.jpg" height="400px" width="320px">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1WHjYYGqaIk0UwOKaAsOPGGG7cf4KOz7_BA&s" height="400px" width="320px">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQoRGGEAMy9g-ofNVZ_qRWVsq7QQjHndpr2Q&s" height="400px" width="320px">
+        </div>
+        <div class="agencybtns">
+            <div class="btn">
+                <h5>* treaking</h5>
+            </div>
+
+             <div class="btn">
+                <h5>* partys</h5>
+             </div>
+
+              <div class="btn">
+                <h5>* food</h5>
+            </div>
+    </section>
+    <!-------------------------------------------------2nd pge ends----------->
+
+     <section class="Agency">
+
+        <div class="agencytext">
+            <h1>Find All Tours, Activites And Courses!</h1>
+            <p>skydive , wateractivites, para gliding ,boating, squbadiving</p>
+        </div>
+        <div class="agencyicon">
+            <a><i class="fa fa-plane" aria-hidden="true"></i></a>
+            <a><i class="fa fa-car" aria-hidden="true"></i></a>
+            <a><i class="fa fa-bed" aria-hidden="true"></i></a>
+
+        </div>
+        <div class="agencybar">
+            <h1>
+                select strtingdate|
+            </h1>
+            <h1>
+                select enddate|
+            </h1>
+            <h1>
+                select country
+            </h1>
+           
+        </div>
+        
+    </section>
+    <!----------------------------------------- 3rd page ends ----------->
+
+     <section class="footer">
+
+    <div class="leftside">
+      <h1> Woeld Travelling </h1>
+      <p>
+        whether you are looking for a world tour <br>
+        packages for couples , a fun family getaway,<br>
+         or an adventuors signature to gulmarg trip
+      </p>
+     
+       <div class="icons">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <br>
+        <br>
+        <buttin class="footerbtn">BACK TO TOP</buttin>
+    </div>
+
+    <div class="middle">
+      <h3>Quick Links</h3>
+      <span>Homepage</span><br>
+      <br>
+      <p> products<br>
+        <br>
+          trails<br>
+          <br>
+          partners<br>
+          <br>
+          support<br>
+          <br>
+          Contact Us<br>
+          <br>
+          blogs
+      </p>
+    </div>
+
+    <div class="right">
+      <h3>about</h3>
+      <p>
+        company<br>
+        <br>
+        customers<br>
+        <br>
+        offices<br>
+      </p>
+    </div>
+
+  </section>
+
+    <div class="copyright">
+      <p>©️ 2024 advencture tours & travels. All rights reserved.</p>
+    </div>
+     
+</body>
+</html>
+
+  
+</body>
+</html>
+
+
